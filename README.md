@@ -1,17 +1,55 @@
-# flashcard_quiz_app
+Flashly – Flashcard Quiz App
 
-A new Flutter project.
+Flashly is a simple and user-friendly flashcard application built with Flutter and Dart as part of the CodeAlpha Internship Program.
 
-## Getting Started
+The app helps users create and study flashcards in an easy and organized way.
 
-This project is a starting point for a Flutter application.
+Features
 
-A few resources to get you started if this is your first Flutter project:
+* Add new flashcards with questions and answers.
+* Edit existing flashcards.
+* Delete flashcards.
+* Show and hide flashcard answers.
+* Navigate between flashcards using Next and Previous buttons.
+* Track study progress with a progress bar.
+* View a completion screen when all flashcards are finished.
+* Study again after completing the flashcards.
+* Save flashcards locally using SharedPreferences.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Flutter
+* Dart
+* SharedPreferences
+* Visual Studio Code
+* Git and GitHub
+
+Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+git clone https://github.com/alaa753/CodeAlpha_FlashcardQuizApp.git
+
+2. Open the project folder:
+
+cd CodeAlpha_FlashcardQuizApp
+
+3. Install dependencies:
+
+flutter pub get
+
+4. Run the application:
+
+flutter run
+
+Project Purpose
+
+This project was developed as part of the CodeAlpha App Development Internship to practice Flutter development, UI design, navigation, state management, and local data storage.
+
+Developer
+
+Alaa Sayadi
+
+GitHub: alaa753
